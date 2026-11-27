@@ -1,0 +1,103 @@
+{
+  "fetched_at": "2026-11-27T06:47:00Z",
+  "files": {
+    "larva-LICENSE.txt": {
+      "bytes": 1120,
+      "sha256": "eafa6585c8e7a3f99fc62ce108d069ecf422c769a78fb980009505bafd14ddb9",
+      "url": "https://raw.githubusercontent.com/kai9987kai/SYNAPSE-ATLAS/8d82b52c8c9f60fa708e2dd15ed8868e36a7d94d/data/larva-LICENSE.txt"
+    },
+    "larva-full.json": {
+      "bytes": 3196472,
+      "sha256": "99757188cd2a85c34e9175ec5de6db66173cc8a147ef5fe1067d38eb02126c3d",
+      "url": "https://raw.githubusercontent.com/kai9987kai/SYNAPSE-ATLAS/8d82b52c8c9f60fa708e2dd15ed8868e36a7d94d/data/larva-full.json"
+    },
+    "README-linked.md": {
+      "bytes": 4803,
+      "sha256": "5f5d744379465008374677044e4d1b91ad6ce6809d02a96ae7310a38ac9303a8",
+      "url": "https://raw.githubusercontent.com/kai9987kai/SYNAPSE-ATLAS/8d82b52c8c9f60fa708e2dd15ed8868e36a7d94d/data/linked-larva/README-linked.md"
+    }
+  },
+  "pdb_files": {
+    "1CRN.pdb": {
+      "bytes": 49491,
+      "sha256": "42199a30a0701864a2a5cc76cd7f35cc544cd0e65fbcf63e03c166543249b811",
+      "url": "https://files.rcsb.org/download/1CRN.pdb",
+      "license": "CC0-1.0 (WWPDB / RCSB PDB Public Domain)"
+    },
+    "1UBQ.pdb": {
+      "bytes": 78570,
+      "sha256": "d4a6812d8951cf6594e6a0763f089e35f5a80b62acb3c117b2c5565228a7b161",
+      "url": "https://files.rcsb.org/download/1UBQ.pdb",
+      "license": "CC0-1.0 (WWPDB / RCSB PDB Public Domain)"
+    },
+    "1L2Y.pdb": {
+      "bytes": 959202,
+      "sha256": "5d1bbb545a312dfff1ae1e64b6d8addecb2f561ddc4011aeb5bee9d1dfcd4438",
+      "url": "https://files.rcsb.org/download/1L2Y.pdb",
+      "license": "CC0-1.0 (WWPDB / RCSB PDB Public Domain)"
+    },
+    "1VII.pdb": {
+      "bytes": 62694,
+      "sha256": "ebecd3d6c0dd9c8b34bcbea9b57c73e4f73986cc674150f0aaa0687db66e77ef",
+      "url": "https://files.rcsb.org/download/1VII.pdb",
+      "license": "CC0-1.0 (WWPDB / RCSB PDB Public Domain)"
+    },
+    "5PTI.pdb": {
+      "bytes": 124416,
+      "sha256": "5f7c9d165cc405e709c5e5437864356dac55534ecb4cea07f3692f9f23845c20",
+      "url": "https://files.rcsb.org/download/5PTI.pdb",
+      "license": "CC0-1.0 (WWPDB / RCSB PDB Public Domain)"
+    },
+    "1SHG.pdb": {
+      "bytes": 61641,
+      "sha256": "1b64db54178d7ca24b2a9c1e375e143ff4a67c5e3ed9bf17b1c0eaee6032eccb",
+      "url": "https://files.rcsb.org/download/1SHG.pdb",
+      "license": "CC0-1.0 (WWPDB / RCSB PDB Public Domain)"
+    },
+    "1PGA.pdb": {
+      "bytes": 59049,
+      "sha256": "908f8dbf3bb7567f36eec4683eb8cfab5ac0c011dfee1b9c940cab7f482bc841",
+      "url": "https://files.rcsb.org/download/1PGA.pdb",
+      "license": "CC0-1.0 (WWPDB / RCSB PDB Public Domain)"
+    },
+    "1ENH.pdb": {
+      "bytes": 63018,
+      "sha256": "9d4774cb36cefbc2b44cec83a72622d31e5e5a1a8ca0bd8cc1c6be98a5deeb0a",
+      "url": "https://files.rcsb.org/download/1ENH.pdb",
+      "license": "CC0-1.0 (WWPDB / RCSB PDB Public Domain)"
+    },
+    "2CI2.pdb": {
+      "bytes": 79218,
+      "sha256": "8a42f06a0a59074eddf9ac6274962057fc965a1256dce268d96b9d903ba4ae4d",
+      "url": "https://files.rcsb.org/download/2CI2.pdb",
+      "license": "CC0-1.0 (WWPDB / RCSB PDB Public Domain)"
+    },
+    "1CSP.pdb": {
+      "bytes": 70875,
+      "sha256": "0b3335beb32172e4e8fab1cf6533db795f88de71f46192904aff67a23a6f5b9e",
+      "url": "https://files.rcsb.org/download/1CSP.pdb",
+      "license": "CC0-1.0 (WWPDB / RCSB PDB Public Domain)"
+    },
+    "1TEN.pdb": {
+      "bytes": 114858,
+      "sha256": "5b2165e4e495d05e230c6438a8585966578fc70006ec228ac0a0d8b65d06c73c",
+      "url": "https://files.rcsb.org/download/1TEN.pdb",
+      "license": "CC0-1.0 (WWPDB / RCSB PDB Public Domain)"
+    },
+    "1A2P.pdb": {
+      "bytes": 531198,
+      "sha256": "f666c1dc491d6994a859f647953c7c8bc9546fdaa4a9be6dfb520955ffbbf903",
+      "url": "https://files.rcsb.org/download/1A2P.pdb",
+      "license": "CC0-1.0 (WWPDB / RCSB PDB Public Domain)"
+    }
+  },
+  "hardware_profile": {
+    "larva_nodes": 3013,
+    "larva_nnz": 111243,
+    "larva_spmv_8ch_ms": 0.912,
+    "larva_magnetic_eigsh_k16_ms": 249.89,
+    "torch_64d_train_step_ms": 65.2309,
+    "peak_python_heap_mb": 69.38,
+    "pdb_downloaded_count": 12
+  }
+}

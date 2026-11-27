@@ -1,0 +1,7 @@
+{
+  "mode": "pilot",
+  "wall_sec": 8.519,
+  "completed_runs": 16,
+  "pending_supervision_batch": "C:\\Users\\kai99\\Desktop\\hj\\results\\supervision\\pilot_batch_01_pending.json",
+  "checkpoint_id": "pilot_c6_seed101_base"
+}

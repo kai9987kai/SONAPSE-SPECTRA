@@ -1,0 +1,117 @@
+{
+  "batch_id": "pilot_batch_01",
+  "genuinely_reviewed_events": 8,
+  "pre_intervention_val_loss": 0.275636,
+  "post_intervention_val_loss": 0.242015,
+  "final_val_loss": 0.242015,
+  "rolled_back": false,
+  "records": [
+    {
+      "timestamp_utc": "2026-11-27T07:24:38Z",
+      "event_id": "ev_pilot_02",
+      "checkpoint_id": "pilot_c6_seed101_base",
+      "auto_rating": 0.384,
+      "ai_rating": 0.28,
+      "verdict": "bounded_edit",
+      "rationale": "High validation MSE (0.616) on high-RMS dual-graft input (0.708 / 0.609) while selector entropy is high (1.396 nats) and phase_spectral receives only 11.07% weight vs 46.14% temporal. Programmatic rule missed this because scalar prob (0.070) < 0.30. Apply bounded reduction in bandwidth penalty (0.03 -> 0.015) and modest +0.18 bias nudge toward phase_spectral.",
+      "bounded_edit": {
+        "bw_penalty_weight": 0.015,
+        "prefer_spectral_bias_delta": 0.18,
+        "pulse_threshold": 1.45
+      },
+      "genuinely_reviewed_by_ai": true
+    },
+    {
+      "timestamp_utc": "2026-11-27T07:24:39Z",
+      "event_id": "ev_pilot_00",
+      "checkpoint_id": "pilot_c6_seed101_base",
+      "auto_rating": 0.4453,
+      "ai_rating": 0.35,
+      "verdict": "bounded_edit",
+      "rationale": "Second worst MSE (0.555) exhibits the same under-modulated output amplitude ([-0.11, -0.22] vs >0.56 input RMS) and low phase_spectral share (10.95%). Reinforce bounded selector bias (+0.12) with relaxed wire penalty (0.015).",
+      "bounded_edit": {
+        "bw_penalty_weight": 0.015,
+        "prefer_spectral_bias_delta": 0.12,
+        "pulse_threshold": 1.45
+      },
+      "genuinely_reviewed_by_ai": true
+    },
+    {
+      "timestamp_utc": "2026-11-27T07:24:40Z",
+      "event_id": "ev_pilot_01",
+      "checkpoint_id": "pilot_c6_seed101_base",
+      "auto_rating": 0.6041,
+      "ai_rating": 0.52,
+      "verdict": "bounded_edit",
+      "rationale": "Highest protocol disagreement in batch (entropy 1.407 nats) with moderate error (0.396). Gentle bounded fine-tune under bw_penalty_weight=0.015 without further logit bias shift to prevent collapse onto a single channel.",
+      "bounded_edit": {
+        "bw_penalty_weight": 0.015,
+        "prefer_spectral_bias_delta": 0.05,
+        "pulse_threshold": 1.45
+      },
+      "genuinely_reviewed_by_ai": true
+    },
+    {
+      "timestamp_utc": "2026-11-27T07:24:40Z",
+      "event_id": "ev_pilot_14",
+      "checkpoint_id": "pilot_c6_seed101_base",
+      "auto_rating": 0.6344,
+      "ai_rating": 0.62,
+      "verdict": "reject",
+      "rationale": "Output magnitudes ([0.276, 0.168]) are already well-modulated and MSE (0.366) is near mid-training expectation; reject extra intervention to avoid overfitting validation samples.",
+      "bounded_edit": {},
+      "genuinely_reviewed_by_ai": true
+    },
+    {
+      "timestamp_utc": "2026-11-27T07:24:40Z",
+      "event_id": "ev_pilot_10",
+      "checkpoint_id": "pilot_c6_seed101_base",
+      "auto_rating": 0.6668,
+      "ai_rating": 0.66,
+      "verdict": "reject",
+      "rationale": "Low Graft-2 RMS (0.334) explains higher selector entropy; keep current weights without additional perturbation.",
+      "bounded_edit": {},
+      "genuinely_reviewed_by_ai": true
+    },
+    {
+      "timestamp_utc": "2026-11-27T07:24:40Z",
+      "event_id": "ev_pilot_15",
+      "checkpoint_id": "pilot_c6_seed101_base",
+      "auto_rating": 0.6774,
+      "ai_rating": 0.68,
+      "verdict": "reject",
+      "rationale": "Error (0.323) is acceptable for 8-bit quantized R1 budget; concur with no-op.",
+      "bounded_edit": {},
+      "genuinely_reviewed_by_ai": true
+    },
+    {
+      "timestamp_utc": "2026-11-27T07:24:40Z",
+      "event_id": "ev_pilot_12",
+      "checkpoint_id": "pilot_c6_seed101_base",
+      "auto_rating": 0.7135,
+      "ai_rating": 0.74,
+      "verdict": "reject",
+      "rationale": "Good source tracking (MSE 0.287); no intervention needed.",
+      "bounded_edit": {},
+      "genuinely_reviewed_by_ai": true
+    },
+    {
+      "timestamp_utc": "2026-11-27T07:24:40Z",
+      "event_id": "ev_pilot_09",
+      "checkpoint_id": "pilot_c6_seed101_base",
+      "auto_rating": 0.7242,
+      "ai_rating": 0.76,
+      "verdict": "reject",
+      "rationale": "Lowest error among screened candidates (MSE 0.276); preserve baseline stability.",
+      "bounded_edit": {},
+      "genuinely_reviewed_by_ai": true
+    }
+  ],
+  "post_checkpoint_id": "pilot_c6_seed101_post_ai_review",
+  "sealed_test_mse_before": 0.276458,
+  "sealed_test_mse_after_teacher_removal": 0.216395,
+  "new_task_aliasing_mse_before": 0.321966,
+  "new_task_aliasing_mse_after_teacher_removal": 0.238474,
+  "gain_persisted_after_teacher_removal": true,
+  "gain_persisted_on_new_task": true
+}

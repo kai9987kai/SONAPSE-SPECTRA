@@ -1,0 +1,24 @@
+# Python byte-compiled / caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+*.egg-info/
+dist/
+build/
+
+# External cached datasets (acquired via scripts/acquire_external_data.py with SHA-256 verification)
+data/external/larva_drosophila/*.json
+data/external/rcsb_pdb_cc0/*.pdb
+data/external/flywire/
+
+# Keep provenance manifests and licenses tracked!
+!data/external/provenance_manifest.json
+!data/external/larva_drosophila/larva-LICENSE.txt
+!data/external/larva_drosophila/README-linked.md
+
+# Large binary checkpoints (>10 MB); compact checkpoints & receipts in checkpoints/ are tracked
+checkpoints/large_blobs/
+*.tmp

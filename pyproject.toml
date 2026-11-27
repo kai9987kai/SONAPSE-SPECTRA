@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sonapse-spectra"
+version = "0.1.0"
+description = "SONAPSE-SPECTRA: Standalone Multidimensional Neuronal Communication and Spatiotemporal Perception Laboratory"
+readme = "README.md"
+requires-python = ">=3.11"
+license = {text = "Apache-2.0"}
+authors = [
+  {name = "SONAPSE-SPECTRA Research Engineering"}
+]
+dependencies = [
+  "numpy>=2.0",
+  "scipy>=1.13",
+  "torch>=2.2",
+  "matplotlib>=3.8",
+  "pandas>=2.2",
+  "networkx>=3.2",
+  "scikit-learn>=1.4",
+  "pytest>=8.0",
+  "fastapi>=0.110",
+  "uvicorn>=0.29",
+]
+
+[project.scripts]
+sonapse-spectra = "sonapse_spectra.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-q"

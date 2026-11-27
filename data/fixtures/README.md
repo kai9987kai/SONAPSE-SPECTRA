@@ -1,0 +1,4 @@
+# Offline Synthetic Fixtures vs Opt-In External Datasets
+
+- **Zero-Network Core Operation:** Passing `--offline` to any CLI command (`sonapse-spectra smoke`, `sonapse-spectra pilot --offline`, `sonapse-spectra primary --offline`) or running `python scripts/run_smoke.py` uses deterministic synthetic generators (`synthetic_modular_96` connectome and `offline_synthetic_protein_fixture`) requiring zero network access and zero external files.
+- **Verified Cached External Data:** When `data/external/` is populated and SHA-256 verified via `python scripts/acquire_external_data.py`, `T2` executes on the full 3,013-neuron, 111,243-edge *Drosophila* L1 larval brain EM connectome (`larva-full.json`, MIT/CC-BY-4.0) and `T5A` executes on 12 experimental CC0 PDB structures from RCSB PDB (`1TEN` and `1A2P` held out in the sealed test split).

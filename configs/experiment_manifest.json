@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0.0",
+  "project": "SONAPSE-SPECTRA",
+  "budgets": {
+    "max_rss_mb": 450,
+    "torch_num_threads": 4,
+    "smoke": {"seeds": [101], "epochs": 6, "max_wall_sec": 20},
+    "pilot": {"seeds": [101, 202], "epochs": 18, "max_wall_sec": 90, "ai_review_max_events": 8},
+    "primary": {"seeds": [101, 202, 303, 404, 505], "epochs": 30, "max_wall_sec": 420}
+  },
+  "communication_arms": [
+    "C1_scalar_only",
+    "C2_matched_vector",
+    "C3_phase_spectral",
+    "C4_temporal_pattern",
+    "C5_adaptive_mixer",
+    "C6_learned_routing",
+    "C7_structural_adaptive"
+  ],
+  "resource_regimes": {
+    "R1_matched_bandwidth": {"wire_budget_bits_per_step": 128, "quantize_bits": 8},
+    "R2_matched_compute": {"target_param_budget": 4200, "quantize_bits": 16},
+    "R3_unrestricted": {"wire_budget_bits_per_step": 4096, "quantize_bits": 32}
+  },
+  "signal_channels": {
+    "SCALAR_SPIKE_RATE": {"default_dim": 1, "energy_per_bit_pj": 0.5, "classical_only": true},
+    "VECTOR_MULTICHANNEL": {"default_dim": 8, "energy_per_bit_pj": 0.65, "classical_only": true},
+    "PHASE_OSCILLATOR": {"default_dim": 4, "energy_per_bit_pj": 0.6, "classical_only": true, "note": "Classical complex/real-pair phase coding; NOT quantum computation"},
+    "FREQUENCY_CODED": {"default_dim": 4, "energy_per_bit_pj": 0.65, "classical_only": true},
+    "TEMPORAL_PATTERN": {"default_dim": 6, "energy_per_bit_pj": 0.55, "classical_only": true},
+    "GRAPH_SPECTRAL_MODE": {"default_dim": 8, "energy_per_bit_pj": 0.7, "classical_only": true},
+    "HYBRID_MULTIPLEX": {"default_dim": 8, "energy_per_bit_pj": 0.75, "classical_only": true},
+    "CLASSICAL_WAVE_SIM": {"default_dim": 4, "energy_per_bit_pj": 0.8, "classical_only": true, "note": "Classical damped graph wave simulation; no quantum advantage implied"}
+  }
+}

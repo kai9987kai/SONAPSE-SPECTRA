@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SONAPSE-SPECTRA — Multidimensional Neuronal Communication &amp; 4D Perception Lab</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div>
+      <h1>SONAPSE-SPECTRA Research Observatory</h1>
+      <div class="subtitle">
+        Measured Multidimensional Neuronal Signalling, Sparse Magnetic Signed Laplacians, Full Larval <em>Drosophila</em> Connectome (N=3,013), &amp; 4D Geometry
+      </div>
+    </div>
+    <div class="badge-row">
+      <span class="badge" id="badge-runs">Loading measured runs...</span>
+      <span class="badge">Classical Math Only (No Quantum Advantage Claims)</span>
+      <span class="badge warn">Sealed Held-Out Test Splits</span>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. Live Oscilloscope & Spectrum Viewer -->
+    <section class="card span-6" aria-label="Oscilloscope and Spectrum Viewer">
+      <h2>
+        <span>1. Multi-Graft Oscilloscope &amp; FFT Spectrum</span>
+        <select id="osc-arm-select" aria-label="Select communication arm">
+          <option value="C5_adaptive_mixer">C5 Adaptive Mixer</option>
+          <option value="C3_phase_spectral">C3 Phase + Magnetic Spectral</option>
+          <option value="C6_learned_routing">C6 Learned Protocol Routing</option>
+          <option value="C1_scalar_only">C1 Scalar Only</option>
+        </select>
+      </h2>
+      <p class="note">Real measured Graft-1 mixed waveform, discrete Fourier spectrum, and 3-source cocktail-party separation.</p>
+      <canvas id="canvas-osc" width="640" height="250"></canvas>
+      <div class="controls" id="osc-metrics"></div>
+    </section>
+
+    <!-- 2. Connectome Traffic & Overlay Map -->
+    <section class="card span-6" aria-label="Connectome Traffic Map">
+      <h2>
+        <span>2. Directed Signed Connectome &amp; Overlay Traffic</span>
+        <button id="btn-toggle-anim" type="button">Pause Traffic</button>
+      </h2>
+      <p class="note">Cyan = Dale's Law Excitatory (+), Rose = Inhibitory (-), Gold Dashed = Causal Developmental Overlay Edges.</p>
+      <canvas id="canvas-connectome" width="640" height="250"></canvas>
+    </section>
+
+    <!-- 3. Signal Mixer & Phase Interference Visualiser -->
+    <section class="card span-4" aria-label="Signal Mixer and Phase Coherence">
+      <h2>3. Signal Mixer &amp; CTC Phase Coherence</h2>
+      <p class="note">Classical Kuramoto/CTC gate g(&Delta;&theta;) = (1 + cos &Delta;&theta;)/2 &amp; node activity heatmap.</p>
+      <div class="controls">
+        <label>Phase Offset &Delta;&theta; (rad): <input type="range" id="slider-phase" min="-3.14" max="3.14" step="0.05" value="0.0" /></label>
+        <span id="phase-readout">0.00 rad (g=1.00)</span>
+      </div>
+      <canvas id="canvas-mixer" width="420" height="230"></canvas>
+    </section>
+
+    <!-- 4. 4D Projection & Hyperplane Slice Explorer -->
+    <section class="card span-4" aria-label="4D Projection Explorer">
+      <h2>4. R&#x2074; Spatial Polytope &amp; Slice Explorer</h2>
+      <p class="note">16-vertex Tesseract in mathematical R&#x2074; (w is 4th spatial axis, NOT time; perspective camera at w=+3.2).</p>
+      <div class="controls">
+        <label>SO(4) xw/zw Angle: <input type="range" id="slider-rot4d" min="0" max="6.28" step="0.05" value="0.9" /></label>
+        <label>Slice w&#x2080;: <input type="range" id="slider-slicew" min="-1.1" max="1.1" step="0.05" value="0.0" /></label>
+      </div>
+      <canvas id="canvas-4d" width="420" height="230"></canvas>
+    </section>
+
+    <!-- 5. Protocol-Selection Timeline -->
+    <section class="card span-4" aria-label="Protocol Selection Timeline">
+      <h2>5. Learned Protocol-Selection Timeline</h2>
+      <p class="note">Measured C6 Gumbel-Softmax allocation across training epochs under wire-bit &amp; energy penalty.</p>
+      <canvas id="canvas-timeline" width="420" height="262"></canvas>
+    </section>
+
+    <!-- 6. Measured Experimental Results Chart -->
+    <section class="card span-12" aria-label="Experimental Results Explorer">
+      <h2>
+        <span>6. Measured Benchmark Results (n=5 Independent Seeds &plusmn; SD)</span>
+        <select id="select-benchmark-chart" aria-label="Select benchmark view">
+          <option value="T1_R1">T1 Signal Separation — R1 Matched Bandwidth</option>
+          <option value="T1_R2">T1 Signal Separation — R2 Matched Compute</option>
+          <option value="T2_BIO">T2 Verified Full Larval Connectome (N=3,013, E=111,243)</option>
+          <option value="T3B_4D">T3B R^4 Spatial Perception (Compartmented vs Flat)</option>
+          <option value="T4_TOPO">T4 Developmental Rewiring &amp; Counterfactuals</option>
+          <option value="T5_PDB">T5A Sealed Held-Out CC0 PDB Proteins (1TEN, 1A2P)</option>
+        </select>
+      </h2>
+      <canvas id="canvas-results" width="1360" height="260"></canvas>
+    </section>
+
+    <!-- 7. Preregistered Hypothesis Statistical Ledger -->
+    <section class="card span-12" aria-label="Preregistered Statistical Table">
+      <h2>7. Preregistered Hypothesis Tests (Holm-Bonferroni Adjusted, Paired n=5 Seeds)</h2>
+      <div style="overflow-x:auto;">
+        <table id="table-hypotheses">
+          <thead>
+            <tr>
+              <th>Hypothesis</th>
+              <th>Comparison</th>
+              <th>Arm Mean &plusmn; SD</th>
+              <th>Baseline Mean &plusmn; SD</th>
+              <th>Mean &Delta; [95% Boot CI]</th>
+              <th>Hedges' g</th>
+              <th>Paired p</th>
+              <th>Holm p</th>
+              <th>Status (&alpha;=0.05)</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <script src="measured_data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,314 @@
+{
+  "batch_id": "pilot_batch_01",
+  "exported_at_utc": "2026-11-27T07:22:43Z",
+  "budget_max_events": 8,
+  "selected_count": 8,
+  "total_candidates_screened": 16,
+  "note": "Automatic judgements are programmatic diagnostics ONLY; supervisor_decision is null until reviewed.",
+  "events": [
+    {
+      "event_id": "ev_pilot_02",
+      "checkpoint_id": "pilot_c6_seed101_base",
+      "task_name": "T1_signal_separation_val",
+      "step": 14,
+      "priority_score": 0.85005,
+      "trigger_reason": "protocol_disagreement",
+      "compact_observation": {
+        "val_sample_idx": 2,
+        "graft1_rms": 0.7082,
+        "graft2_rms": 0.6085,
+        "phase_diff_rad": 0.25,
+        "protocol_probs": [
+          0.0699,
+          0.4614,
+          0.1107,
+          0.1458,
+          0.2123
+        ],
+        "protocol_entropy_nats": 1.3961,
+        "val_sample_mse": 0.616
+      },
+      "model_prediction": [
+        -0.0151,
+        -0.0362,
+        -0.1115,
+        0.0344,
+        0.0225,
+        -0.2245
+      ],
+      "automatic_judgement": {
+        "auto_rating": 0.384,
+        "auto_action": "keep_current",
+        "rule_note": "Programmatic threshold heuristic (NOT AI supervision)"
+      },
+      "supervisor_decision": null,
+      "applied_intervention": null
+    },
+    {
+      "event_id": "ev_pilot_00",
+      "checkpoint_id": "pilot_c6_seed101_base",
+      "task_name": "T1_signal_separation_val",
+      "step": 14,
+      "priority_score": 0.80665,
+      "trigger_reason": "protocol_disagreement",
+      "compact_observation": {
+        "val_sample_idx": 0,
+        "graft1_rms": 0.6298,
+        "graft2_rms": 0.5687,
+        "phase_diff_rad": 0.25,
+        "protocol_probs": [
+          0.0692,
+          0.4626,
+          0.1095,
+          0.1482,
+          0.2105
+        ],
+        "protocol_entropy_nats": 1.3946,
+        "val_sample_mse": 0.55467
+      },
+      "model_prediction": [
+        0.0119,
+        -0.0047,
+        -0.1111,
+        0.0634,
+        0.0447,
+        -0.2224
+      ],
+      "automatic_judgement": {
+        "auto_rating": 0.4453,
+        "auto_action": "keep_current",
+        "rule_note": "Programmatic threshold heuristic (NOT AI supervision)"
+      },
+      "supervisor_decision": null,
+      "applied_intervention": null
+    },
+    {
+      "event_id": "ev_pilot_01",
+      "checkpoint_id": "pilot_c6_seed101_base",
+      "task_name": "T1_signal_separation_val",
+      "step": 14,
+      "priority_score": 0.69934,
+      "trigger_reason": "protocol_disagreement",
+      "compact_observation": {
+        "val_sample_idx": 1,
+        "graft1_rms": 0.5248,
+        "graft2_rms": 0.3939,
+        "phase_diff_rad": 0.25,
+        "protocol_probs": [
+          0.0726,
+          0.4533,
+          0.1093,
+          0.154,
+          0.2108
+        ],
+        "protocol_entropy_nats": 1.4073,
+        "val_sample_mse": 0.39592
+      },
+      "model_prediction": [
+        0.0173,
+        0.0188,
+        -0.071,
+        0.0638,
+        0.0459,
+        -0.201
+      ],
+      "automatic_judgement": {
+        "auto_rating": 0.6041,
+        "auto_action": "keep_current",
+        "rule_note": "Programmatic threshold heuristic (NOT AI supervision)"
+      },
+      "supervisor_decision": null,
+      "applied_intervention": null
+    },
+    {
+      "event_id": "ev_pilot_14",
+      "checkpoint_id": "pilot_c6_seed101_base",
+      "task_name": "T1_signal_separation_val",
+      "step": 14,
+      "priority_score": 0.66674,
+      "trigger_reason": "protocol_disagreement",
+      "compact_observation": {
+        "val_sample_idx": 14,
+        "graft1_rms": 0.5877,
+        "graft2_rms": 0.4716,
+        "phase_diff_rad": 0.25,
+        "protocol_probs": [
+          0.0621,
+          0.4781,
+          0.1106,
+          0.135,
+          0.2142
+        ],
+        "protocol_entropy_nats": 1.3693,
+        "val_sample_mse": 0.36564
+      },
+      "model_prediction": [
+        -0.0312,
+        0.0814,
+        0.2763,
+        0.107,
+        0.0914,
+        0.1679
+      ],
+      "automatic_judgement": {
+        "auto_rating": 0.6344,
+        "auto_action": "keep_current",
+        "rule_note": "Programmatic threshold heuristic (NOT AI supervision)"
+      },
+      "supervisor_decision": null,
+      "applied_intervention": null
+    },
+    {
+      "event_id": "ev_pilot_10",
+      "checkpoint_id": "pilot_c6_seed101_base",
+      "task_name": "T1_signal_separation_val",
+      "step": 14,
+      "priority_score": 0.65303,
+      "trigger_reason": "protocol_disagreement",
+      "compact_observation": {
+        "val_sample_idx": 10,
+        "graft1_rms": 0.4684,
+        "graft2_rms": 0.3344,
+        "phase_diff_rad": 0.25,
+        "protocol_probs": [
+          0.0712,
+          0.4598,
+          0.1051,
+          0.1586,
+          0.2054
+        ],
+        "protocol_entropy_nats": 1.3992,
+        "val_sample_mse": 0.33324
+      },
+      "model_prediction": [
+        0.0198,
+        0.0248,
+        -0.0572,
+        0.0622,
+        0.0408,
+        -0.2009
+      ],
+      "automatic_judgement": {
+        "auto_rating": 0.6668,
+        "auto_action": "keep_current",
+        "rule_note": "Programmatic threshold heuristic (NOT AI supervision)"
+      },
+      "supervisor_decision": null,
+      "applied_intervention": null
+    },
+    {
+      "event_id": "ev_pilot_15",
+      "checkpoint_id": "pilot_c6_seed101_base",
+      "task_name": "T1_signal_separation_val",
+      "step": 14,
+      "priority_score": 0.64526,
+      "trigger_reason": "protocol_disagreement",
+      "compact_observation": {
+        "val_sample_idx": 15,
+        "graft1_rms": 0.4699,
+        "graft2_rms": 0.3724,
+        "phase_diff_rad": 0.25,
+        "protocol_probs": [
+          0.0701,
+          0.4594,
+          0.1088,
+          0.1502,
+          0.2115
+        ],
+        "protocol_entropy_nats": 1.3982,
+        "val_sample_mse": 0.32257
+      },
+      "model_prediction": [
+        0.001,
+        0.0024,
+        -0.0724,
+        0.0475,
+        0.0379,
+        -0.192
+      ],
+      "automatic_judgement": {
+        "auto_rating": 0.6774,
+        "auto_action": "keep_current",
+        "rule_note": "Programmatic threshold heuristic (NOT AI supervision)"
+      },
+      "supervisor_decision": null,
+      "applied_intervention": null
+    },
+    {
+      "event_id": "ev_pilot_12",
+      "checkpoint_id": "pilot_c6_seed101_base",
+      "task_name": "T1_signal_separation_val",
+      "step": 14,
+      "priority_score": 0.60759,
+      "trigger_reason": "protocol_disagreement",
+      "compact_observation": {
+        "val_sample_idx": 12,
+        "graft1_rms": 0.4355,
+        "graft2_rms": 0.3854,
+        "phase_diff_rad": 0.25,
+        "protocol_probs": [
+          0.0599,
+          0.488,
+          0.1083,
+          0.1347,
+          0.2091
+        ],
+        "protocol_entropy_nats": 1.3568,
+        "val_sample_mse": 0.2865
+      },
+      "model_prediction": [
+        -0.0199,
+        0.0862,
+        0.2351,
+        0.1058,
+        0.0884,
+        0.1283
+      ],
+      "automatic_judgement": {
+        "auto_rating": 0.7135,
+        "auto_action": "keep_current",
+        "rule_note": "Programmatic threshold heuristic (NOT AI supervision)"
+      },
+      "supervisor_decision": null,
+      "applied_intervention": null
+    },
+    {
+      "event_id": "ev_pilot_09",
+      "checkpoint_id": "pilot_c6_seed101_base",
+      "task_name": "T1_signal_separation_val",
+      "step": 14,
+      "priority_score": 0.60709,
+      "trigger_reason": "protocol_disagreement",
+      "compact_observation": {
+        "val_sample_idx": 9,
+        "graft1_rms": 0.5672,
+        "graft2_rms": 0.4266,
+        "phase_diff_rad": 0.25,
+        "protocol_probs": [
+          0.0636,
+          0.4704,
+          0.112,
+          0.1393,
+          0.2148
+        ],
+        "protocol_entropy_nats": 1.3801,
+        "val_sample_mse": 0.2758
+      },
+      "model_prediction": [
+        0.0086,
+        0.1374,
+        0.2976,
+        0.1461,
+        0.1147,
+        0.1724
+      ],
+      "automatic_judgement": {
+        "auto_rating": 0.7242,
+        "auto_action": "keep_current",
+        "rule_note": "Programmatic threshold heuristic (NOT AI supervision)"
+      },
+      "supervisor_decision": null,
+      "applied_intervention": null
+    }
+  ]
+}
